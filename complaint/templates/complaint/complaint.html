@@ -1,0 +1,28 @@
+<html> 
+    <body>
+        <form method="post">
+            Username :
+            <input type="text" name="username"required><br><br>
+            Email ID :
+            <input type="email" name="email"required><br><br>
+            Complaint Category :
+            <select name ="catogory">
+                <option>Incorrect Guidence</option>
+                <option>Delay in Assitence</option>
+                <option>Consultant Behaviour</option>
+                <option>Document Related Issue</option>
+                <option>Other</option>
+            </select><br><br>
+            Request ID (optional) :
+            <input type="text" name="request_id"><br><br>
+            Complaint Subject :
+            <input type="text" name="subject" required><br><br>
+            Complaint Description :
+            <textarea name="description" required></textarea><br><br>
+            Upload Evidence :
+            <input type="file" name="evidence"><br><br>
+            <button type="submit">Submit Complaint</button>
+            <button type="reset">Cancel</button>
+        </form>
+    </body>
+</html>

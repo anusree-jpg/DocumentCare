@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Notification Form</title>
+</head>
+
+<body>
+
+    <h1 align="center">DOCUCARE</h1>
+    <h2 align="center">Create Notification</h2>
+    <p align="center">ADMIN DASHBOARD</p>
+
+    <hr>
+
+    <form>
+
+        <label>Notification Title:</label>
+        <input type="text" name="title"
+        placeholder="Enter notification title" required>
+
+        <br><br>
+
+        <label>Notification Type:</label>
+        <select name="type">
+            <option>General Update</option>
+            <option>Document Reminder</option>
+            <option>Important Alert</option>
+        </select>
+
+        <br><br>
+
+        <label>Send To:</label>
+        <select name="recipient">
+            <option>All Users</option>
+            <option>Specific User</option>
+        </select>
+
+        <br><br>
+
+        <label>Description:</label>
+        <textarea name="description"
+        placeholder="Enter notification details"
+        rows="5" cols="30" required></textarea>
+
+        <br><br>
+
+        <center>
+            <input type="submit" value="Send Notification">
+            <input type="reset" value="Clear">
+        </center>
+
+    </form>
+
+    <br>
+    <hr>
+
+</body>
+</html>
